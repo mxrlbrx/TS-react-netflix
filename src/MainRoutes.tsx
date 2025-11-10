@@ -1,7 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
-import App from "./screens/home/App.jsx"
-import { MovieDetails } from "./screens/movie/MovieDetails.jsx"
-import { Layout } from "./components/Layout.jsx"
+import App from "./screens/home/App.js"
+import { MovieDetails } from "./screens/movie/MovieDetails.js"
+import { Layout } from "./components/Layout.js"
 
 export function MainRoutes() {
   return <Router>
